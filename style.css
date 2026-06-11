@@ -1,0 +1,14 @@
+body{
+    background-color: rgb(198, 241, 241);
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+h1,u{
+    color: rgb(116, 162, 147);
+    font-size: 50px;
+}
+
+p{
+    color: rgb(237, 178, 101);
+    font-size: 30px;
+}
